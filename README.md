@@ -35,8 +35,8 @@ Marketplace de productos para el cuidado de automóviles, desarrollado como part
 
 ## Integrantes
 
-- Cesar Anabalon – 21.587.124-k
-- Matias Guerrero – 19.743.134-2
+- Cesar Anabalon 
+- Matias Guerrero 
 
 ## Tecnologías
 
